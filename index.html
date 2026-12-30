@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سوفر برو - أقوى سبوفر HWID</title>
+<meta name="description" content="سوفر برو - أقوى سبوفر HWID لألعاب Fortnite, Valorant, Warzone. ضمان 7 أيام.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue: #0066FF;
+  --blue-dark: #0044CC;
+  --blue-light: #E6F0FF;
+  --blue-glow: #3388FF;
+  --white: #FFFFFF;
+  --dark: #0A1628;
+  --gray: #6B7A8F;
+  --gray-light: #F5F8FC;
+  --success: #00C853;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Cairo', sans-serif;
+  background: var(--white);
+  color: var(--dark);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+a { text-decoration: none; color: inherit; }
+
+/* ===== HEADER ===== */
+header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,102,255,0.1);
+  padding: 16px 0;
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo {
+  font-size: 24px; font-weight: 900;
+  background: linear-gradient(135deg, var(--blue), var(--blue-glow));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.logo span { color: var(--dark); -webkit-text-fill-color: var(--dark); }
+nav { display: flex; gap: 32px; align-items: center; }
+nav a { font-weight: 600; color: var(--gray); transition: color 0.3s; font-size: 15px; }
+nav a:hover { color: var(--blue); }
+.btn {
+  display: inline-block; padding: 12px 28px; border-radius: 10px;
+  font-weight: 700; font-size: 15px; transition: all 0.3s; cursor: pointer;
+  border: none; text-align: center;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--blue), var(--blue-glow));
+  color: var(--white); box-shadow: 0 4px 20px rgba(0,102,255,0.3);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,102,255,0.4); }
+.btn-outline {
+  background: transparent; color: var(--blue);
+  border: 2px solid var(--blue);
+}
+.btn-outline:hover { background: var(--blue); color: var(--white); }
+
+/* ===== HERO ===== */
+.hero {
+  padding: 160px 0 100px;
+  background: linear-gradient(180deg, var(--blue-light) 0%, var(--white) 100%);
+  position: relative;
+}
+.hero::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(0,102,255,0.08) 0%, transparent 50%),
+              radial-gradient(circle at 70% 80%, rgba(51,136,255,0.06) 0%, transparent 40%);
+  pointer-events: none;
+}
+.hero-content { position: relative; z-index: 2; text-align: center; max-width: 800px; margin: 0 auto; }
+.badge {
+  display: inline-block; padding: 8px 20px; border-radius: 50px;
+  background: rgba(0,102,255,0.1); color: var(--blue);
+  font-weight: 700; font-size: 14px; margin-bottom: 24px;
+  border: 1px solid rgba(0,102,255,0.2);
+}
+.hero h1 {
+  font-size: 56px; font-weight: 900; line-height: 1.2;
+  margin-bottom: 20px; color: var(--dark);
+}
+.hero h1 .gradient {
+  background: linear-gradient(135deg, var(--blue), var(--blue-glow));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero p { font-size: 20px; color: var(--gray); margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.hero-stats {
+  display: flex; gap: 48px; justify-content: center; margin-top: 60px;
+  padding-top: 40px; border-top: 1px solid rgba(0,102,255,0.1);
+}
+.stat { text-align: center; }
+.stat-num { font-size: 32px; font-weight: 900; color: var(--blue); }
+.stat-label { font-size: 14px; color: var(--gray); font-weight: 600; }
+
+/* ===== FEATURES ===== */
+.features { padding: 100px 0; background: var(--white); }
+.section-title { text-align: center; margin-bottom: 60px; }
+.section-title h2 { font-size: 40px; font-weight: 900; margin-bottom: 16px; }
+.section-title p { font-size: 18px; color: var(--gray); }
+.features-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+.feature-card {
+  padding: 32px; border-radius: 16px;
+  background: var(--white);
+  border: 1px solid rgba(0,102,255,0.1);
+  transition: all 0.3s;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,102,255,0.1);
+  border-color: var(--blue);
+}
+.feature-icon {
+  width: 56px; height: 56px; border-radius: 14px;
+  background: var(--blue-light); display: flex; align-items: center; justify-content: center;
+  font-size: 28px; margin-bottom: 20px;
+}
+.feature-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+.feature-card p { color: var(--gray); font-size: 15px; }
+
+/* ===== PRICING ===== */
+.pricing {
+  padding: 100px 0;
+  background: var(--gray-light);
+}
+.pricing-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px; max-width: 1000px; margin: 0 auto;
+}
+.price-card {
+  padding: 40px 32px; border-radius: 20px;
+  background: var(--white);
+  border: 2px solid transparent;
+  text-align: center; transition: all 0.3s;
+  position: relative;
+}
+.price-card.popular {
+  border-color: var(--blue);
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(0,102,255,0.15);
+}
+.popular-badge {
+  position: absolute; top: -14px; right: 50%; transform: translateX(50%);
+  background: linear-gradient(135deg, var(--blue), var(--blue-glow));
+  color: var(--white); padding: 6px 24px; border-radius: 50px;
+  font-size: 13px; font-weight: 700;
+}
+.price-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.price-card .price { font-size: 48px; font-weight: 900; color: var(--blue); margin: 16px 0; }
+.price-card .price span { font-size: 16px; color: var(--gray); font-weight: 600; }
+.price-card ul { list-style: none; margin: 24px 0; text-align: right; }
+.price-card ul li {
+  padding: 10px 0; border-bottom: 1px solid var(--gray-light);
+  font-size: 15px; color: var(--dark);
+  display: flex; align-items: center; gap: 10px;
+}
+.price-card ul li::before {
+  content: '✓'; color: var(--success); font-weight: 900;
+  min-width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;
+  background: rgba(0,200,83,0.1); border-radius: 50%; font-size: 12px;
+}
+.price-card .btn { width: 100%; margin-top: 8px; }
+
+/* ===== GAMES ===== */
+.games { padding: 100px 0; background: var(--white); }
+.games-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px; max-width: 800px; margin: 0 auto;
+}
+.game-card {
+  padding: 24px 16px; border-radius: 14px; text-align: center;
+  background: var(--gray-light); border: 1px solid rgba(0,102,255,0.1);
+  font-weight: 700; font-size: 15px; transition: all 0.3s;
+}
+.game-card:hover { border-color: var(--blue); color: var(--blue); }
+.game-emoji { font-size: 36px; display: block; margin-bottom: 10px; }
+
+/* ===== FAQ ===== */
+.faq { padding: 100px 0; background: var(--gray-light); }
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  background: var(--white); border-radius: 14px;
+  margin-bottom: 12px; overflow: hidden;
+  border: 1px solid rgba(0,102,255,0.1);
+}
+.faq-q {
+  padding: 20px 24px; font-weight: 700; font-size: 16px;
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+}
+.faq-q::after { content: '▼'; color: var(--blue); font-size: 12px; transition: transform 0.3s; }
+.faq-item.active .faq-q::after { transform: rotate(180deg); }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height 0.4s ease;
+  color: var(--gray); font-size: 15px; line-height: 1.8;
+}
+.faq-item.active .faq-a { max-height: 300px; padding: 0 24px 20px; }
+
+/* ===== CTA ===== */
+.cta {
+  padding: 80px 0; text-align: center;
+  background: linear-gradient(135deg, var(--blue), var(--blue-glow));
+  color: var(--white);
+}
+.cta h2 { font-size: 36px; font-weight: 900; margin-bottom: 16px; }
+.cta p { font-size: 18px; opacity: 0.9; margin-bottom: 32px; }
+.cta .btn {
+  background: var(--white); color: var(--blue);
+  font-size: 18px; padding: 16px 40px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  padding: 60px 0 30px; background: var(--dark); color: var(--white);
+}
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 40px;
+}
+.footer-brand .logo { font-size: 24px; }
+.footer-brand p { color: rgba(255,255,255,0.6); margin-top: 12px; font-size: 14px; }
+.footer-col h4 { font-size: 16px; margin-bottom: 16px; }
+.footer-col a { display: block; color: rgba(255,255,255,0.6); font-size: 14px; padding: 6px 0; transition: color 0.3s; }
+.footer-col a:hover { color: var(--blue-glow); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 24px; text-align: center;
+  color: rgba(255,255,255,0.4); font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav a:not(.btn) { display: none; }
+  .hero h1 { font-size: 36px; }
+  .hero p { font-size: 16px; }
+  .hero-stats { gap: 24px; flex-wrap: wrap; }
+  .stat-num { font-size: 24px; }
+  .features-grid { grid-template-columns: 1fr; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .price-card.popular { transform: scale(1); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .section-title h2 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo">سوفر<span>برو</span></a>
+    <nav>
+      <a href="#features">المميزات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#games">الألعاب</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#pricing" class="btn btn-primary">اشترِ الآن</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="badge">🏆 الأقوى في السوق — منذ 2017</div>
+    <h1>
+      أقوى سبوفر HWID
+      <br>
+      <span class="gradient">لألعابك المفضلة</span>
+    </h1>
+    <p>
+      غيّر معرفات جهازك — MAC, UUID, Serial, TPM — بضغطة زر.
+      يشتغل مع كل Anti-cheat. ضمان استرجاع 7 أيام.
+    </p>
+    <div class="hero-buttons">
+      <a href="#pricing" class="btn btn-primary">🚀 ابدأ الآن</a>
+      <a href="#features" class="btn btn-outline">اكتشف المميزات</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">150K+</div>
+        <div class="stat-label">زبون سعيد</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3M+</div>
+        <div class="stat-label">تشغيل ناجح</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">99.7%</div>
+        <div class="stat-label">uptime</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">9 سنوات</div>
+        <div class="stat-label">خبرة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-title">
+      <h2>وش يسوي سوفر برو؟ ⚡</h2>
+      <p>كل اللي تحتاجه عشان تلعب بدون مشاكل</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>تغيير HWID كامل</h3>
+        <p>يغيّر MAC address, UUID, Serial, TPM, GPU — كل المعرفات دفعة واحدة بضغطة زر.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎮</div>
+        <h3>يدعم كل الألعاب</h3>
+        <p>Fortnite, Valorant, Warzone, COD, PUBG, Apex, Rust — كل الألعاب المدعومة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>ضمان 7 أيام</h3>
+        <p>لو ما اشتغل على جهازك — رجّع الفلوس كاملة. بدون أسئلة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>خفيف وسريع</h3>
+        <p>Kernel-level. ما ياخذ RAM. ما يبطّئ الجهاز. يشتغل فوراً.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <h3>تحديثات مجانية</h3>
+        <p>لعبة جديدة؟ Anti-cheat قوي؟ تحديث مجاني تلقائي.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>دعم فوري</h3>
+        <p>Discord support — رد خلال 24 ساعة. نساعدك لآخر لحظة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-title">
+      <h2>الأسعار 💰</h2>
+      <p>اختر الخطة المناسبة لك — كل الخطط فيها كل المميزات</p>
+    </div>
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <h3>يومي</h3>
+        <div class="price">$4.99 <span>/ يوم</span></div>
+        <ul>
+          <li>كل المميزات مفعّلة</li>
+          <li>جهاز واحد</li>
+          <li>تحديثات مجانية</li>
+          <li>دعم Discord</li>
+          <li>ضمان 7 أيام</li>
+        </ul>
+        <a href="#" class="btn btn-outline">اشترِ الآن</a>
+      </div>
+
+      <div class="price-card popular">
+        <div class="popular-badge">⭐ الأكثر مبيعاً</div>
+        <h3>شهري</h3>
+        <div class="price">$24.99 <span>/ شهر</span></div>
+        <ul>
+          <li>كل المميزات مفعّلة</li>
+          <li>جهاز واحد</li>
+          <li>تحديثات مجانية</li>
+          <li>دعم Discord</li>
+          <li>ضمان 7 أيام</li>
+          <li>أولوية الدعم</li>
+        </ul>
+        <a href="#" class="btn btn-primary">اشترِ الآن</a>
+      </div>
+
+      <div class="price-card">
+        <h3>أسبوعي</h3>
+        <div class="price">$13.99 <span>/ أسبوع</span></div>
+        <ul>
+          <li>كل المميزات مفعّلة</li>
+          <li>جهاز واحد</li>
+          <li>تحديثات مجانية</li>
+          <li>دعم Discord</li>
+          <li>ضمان 7 أيام</li>
+        </ul>
+        <a href="#" class="btn btn-outline">اشترِ الآن</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section class="games" id="games">
+  <div class="container">
+    <div class="section-title">
+      <h2>الألعاب المدعومة 🎮</h2>
+      <p>سوفر برو يشتغل مع كل Anti-cheat مشهور</p>
+    </div>
+    <div class="games-grid">
+      <div class="game-card"><span class="game-emoji">🎯</span>Fortnite</div>
+      <div class="game-card"><span class="game-emoji">🔫</span>Valorant</div>
+      <div class="game-card"><span class="game-emoji">💥</span>Warzone</div>
+      <div class="game-card"><span class="game-emoji">🎖️</span>COD</div>
+      <div class="game-card"><span class="game-emoji">🏆</span>PUBG</div>
+      <div class="game-card"><span class="game-emoji">🦊</span>Apex</div>
+      <div class="game-card"><span class="game-emoji">🔧</span>Rust</div>
+      <div class="game-card"><span class="game-emoji">🚗</span>GTA V</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-title">
+      <h2>الأسئلة الشائعة ❓</h2>
+      <p>كل اللي تبي تعرفه عن سوفر برو</p>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item active">
+        <div class="faq-q">وش هو سبوفر HWID؟</div>
+        <div class="faq-a">سبوفر HWID يغيّر المعرفات الفريدة اللي يرسلها جهازك — مثل MAC address, UUID, Serial — عشان اللعبة تشوف جهاز مختلف تماماً. بدون ما تغيّر العتاد نفسه.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">هل يشتغل على ويندوز 10 و 11؟</div>
+        <div class="faq-a">نعم! سوفر برو يشتغل على Windows 10 (1909+) و Windows 11 (حتى 25H2). أي إصدار، أي جهاز.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">هل يأثر على الجهاز؟</div>
+        <div class="faq-a">لا! السبوفر يشتغل في الذاكرة فقط. ما يكتب في الـ Registry، ما يغيّر BIOS، ما يمس القرص. بعد Reboot كل شيء يرجع طبيعي.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">وش هي شروط الضمان؟</div>
+        <div class="faq-a">لو السبوفر ما اشتغل على جهازك — رجّع الفلوس كاملة خلال 7 أيام. بدون أسئلة.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">كيف أستلم المفتاح؟</div>
+        <div class="faq-a">بعد الدفع — يستلم المفتاح فوراً على Discord أو الإيميل. البرنامج يتحقق من المفتاح أون-لاين.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">هل فيه تحديثات مجانية؟</div>
+        <div class="faq-a">نعم! كل التحديثات مجانية — لعبة جديدة، anti-cheat قوي، ويندوز جديد. البرنامج يتحدّث تلقائياً.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>جاهز تلعب بدون مشاكل؟ 🎮</h2>
+    <p>انضم لـ 150,000+ زبون سعيد — ابدأ اليوم</p>
+    <a href="#pricing" class="btn">🚀 ابدأ الآن</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">سوفر<span style="color: var(--blue-glow);">برو</span></div>
+        <p>أقوى سبوفر HWID في السوق — منذ 2017. ضمان استرجاع 7 أيام.</p>
+      </div>
+      <div class="footer-col">
+        <h4>المنتج</h4>
+        <a href="#features">المميزات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#games">الألعاب</a>
+        <a href="#faq">الأسئلة</a>
+      </div>
+      <div class="footer-col">
+        <h4>الدعم</h4>
+        <a href="https://discord.gg/spooferbra" target="_blank">Discord</a>
+        <a href="https://t.me/spooferbra" target="_blank">Telegram</a>
+        <a href="mailto:support@spooferbra.com" target="_blank">Email</a>
+        <a href="#faq">مركز المساعدة</a>
+      </div>
+      <div class="footer-col">
+        <h4>قانوني</h4>
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">شروط الاستخدام</a>
+        <a href="#">سياسة الاسترجاع</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 سوفر برو. جميع الحقوق محفوظة.
+    </div>
+  </div>
+</footer>
+
+<script>
+// FAQ Accordion
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasActive = item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+    if (!wasActive) item.classList.add('active');
+  });
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// All external links open in new tab
+document.querySelectorAll('a[href^="http"]').forEach(a => {
+  a.setAttribute('target', '_blank');
+  a.setAttribute('rel', 'noopener noreferrer');
+});
+</script>
+
+</body>
+</html>
